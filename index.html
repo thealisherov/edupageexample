@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPro - Zamonaviy Ta'lim Platformasi</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">EduPro</div>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Asosiy</a></li>
+            <li><a href="#info">Ma'lumot</a></li>
+            <li><a href="#courses">Kurslar</a></li>
+            <li><a href="#teachers">O'qituvchilar</a></li>
+            <li><a href="#results">Natijalar</a></li>
+            <li><a href="#testimonials">Fikrlar</a></li>
+            <li><a href="#contact">Bog'lanish</a></li> <!-- New nav link -->
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Kelajakni Birga Quramiz</h1>
+            <p>Zamonaviy ta'lim platformasi orqali o'z bilimingizni oshiring va kelajagingizni yarating. Professional o'qituvchilar va sifatli kurslar sizni kutmoqda!</p>
+            <a href="#courses" class="cta-button">Kurslarni Ko'rish</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop" alt="Ta'lim">
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-section" id="info">
+        <h2 class="section-title">Nima Uchun Biz?</h2>
+        <div class="info-cards">
+            <div class="info-card">
+                <div class="info-icon">🎓</div>
+                <h3>Sifatli Ta'lim</h3>
+                <p>Eng yuqori standartlarga mos keladigan ta'lim dasturlari va kurslar</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">👨‍🏫</div>
+                <h3>Professional Mutaxassislar</h3>
+                <p>Tajribali va malakali o'qituvchilar jamoasi sizga yordam beradi</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">💻</div>
+                <h3>Zamonaviy Texnologiyalar</h3>
+                <p>Online va offline formatda qulay o'qish imkoniyati</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">📜</div>
+                <h3>Xalqaro Sertifikatlar</h3>
+                <p>Kurs yakunida tan olingan sertifikat olish imkoniyati</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses-section" id="courses">
+        <h2 class="section-title">Mashhur Kurslar</h2>
+        <div class="carousel-container">
+            <div class="carousel" id="coursesCarousel">
+                <div class="course-card">
+                    <div class="course-image">💻</div>
+                    <div class="course-content">
+                        <h3>Web Dasturlash</h3>
+                        <p>HTML, CSS, JavaScript va zamonaviy ramkalar</p>
+                        <p class="course-price">500,000 so'm</p>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">🎨</div>
+                    <div class="course-content">
+                        <h3>Grafik Dizayn</h3>
+                        <p>Adobe Photoshop, Illustrator va dizayn asoslari</p>
+                        <p class="course-price">400,000 so'm</p>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">📱</div>
+                    <div class="course-content">
+                        <h3>Mobile Dasturlash</h3>
+                        <p>Android va iOS platformalari uchun dasturlar</p>
+                        <p class="course-price">600,000 so'm</p>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">🤖</div>
+                    <div class="course-content">
+                        <h3>Sun'iy Intellekt</h3>
+                        <p>Machine Learning va Deep Learning asoslari</p>
+                        <p class="course-price">700,000 so'm</p>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">📊</div>
+                    <div class="course-content">
+                        <h3>Ma'lumotlar Tahlili</h3>
+                        <p>Data Science va Business Analytics</p>
+                        <p class="course-price">550,000 so'm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-nav">
+            <button class="carousel-btn" onclick="scrollCarousel(-1)">← Orqaga</button>
+            <button class="carousel-btn" onclick="scrollCarousel(1)">Oldinga →</button>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="teachers-section" id="teachers">
+        <h2 class="section-title">Bizning O'qituvchilar</h2>
+        <div class="teachers-grid">
+            <div class="teacher-card">
+                <div class="teacher-avatar">👨‍💼</div>
+                <h3>Alisher Karimov</h3>
+                <p>Web Dasturlash Mentori</p>
+                <p>10+ yillik tajriba</p>
+            </div>
+            <div class="teacher-card">
+                <div class="teacher-avatar">👩‍💼</div>
+                <h3>Dilnoza Rahimova</h3>
+                <p>Grafik Dizayn Ustasi</p>
+                <p>8+ yillik tajriba</p>
+            </div>
+            <div class="teacher-card">
+                <div class="teacher-avatar">👨‍🏫</div>
+                <h3>Bobur Tursunov</h3>
+                <p>Mobile Dasturlash Eksperti</p>
+                <p>12+ yillik tajriba</p>
+            </div>
+            <div class="teacher-card">
+                <div class="teacher-avatar">👩‍🔬</div>
+                <h3>Nigora Yusupova</h3>
+                <p>AI va ML Mutaxassisi</p>
+                <p>7+ yillik tajriba</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section" id="results">
+        <h2 class="section-title">Bizning Natijalar</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">5000+</div>
+                <div class="stat-label">O'quvchilar</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Kurslar</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">30+</div>
+                <div class="stat-label">O'qituvchilar</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Mamnunlik</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <h2 class="section-title">O'quvchilar Fikri</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">"EduPro platformasi orqali web dasturlashni o'rgandim va hozir yaxshi ish topib ishlayman. Juda rahmat!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👤</div>
+                    <div class="author-info">
+                        <h4>Javohir Ahmadov</h4>
+                        <p>Web Developer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"O'qituvchilar juda professional va material juda tushunarli tushuntiriladi. Hammaga tavsiya qilaman!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👤</div>
+                    <div class="author-info">
+                        <h4>Malika Rustamova</h4>
+                        <p>Grafik Dizayner</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Eng yaxshi ta'lim platformasi! Sifatli kurslar va qulay narxlar. Mening hayotimni o'zgartirdi."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">👤</div>
+                    <div class="author-info">
+                        <h4>Sardor Ismoilov</h4>
+                        <p>Mobile Developer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (New) -->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">Biz Bilan Bog'laning</h2>
+        <div class="contact-form">
+            <form action="#" method="POST">
+                <label for="name">Ism Familiya:</label>
+                <input type="text" id="name" name="name" required placeholder="To'liq ismingizni kiriting">
+
+                <label for="email">Elektron Pochta:</label>
+                <input type="email" id="email" name="email" required placeholder="Elektron pochtangizni kiriting">
+
+                <label for="message">Xabar:</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Xabaringizni yozing"></textarea>
+
+                <button type="submit" class="submit-button">Xabar Yuborish</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>EduPro</h3>
+                <p>Zamonaviy ta'lim platformasi orqali o'z kelajagingizni qurasiz.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Instagram">📸</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Tez Havolalar</h3>
+                <a href="#courses">Kurslar</a>
+                <a href="#teachers">O'qituvchilar</a>
+                <a href="#results">Natijalar</a>
+                <a href="#testimonials">Fikrlar</a>
+                <a href="#contact">Bog'lanish</a>
+            </div>
+            <div class="footer-section">
+                <h3>Bog'lanish</h3>
+                <p>📧 info@edupro.uz</p>
+                <p>📱 +998 90 123 45 67</p>
+                <p>📍 Toshkent, O'zbekiston</p>
+            </div>
+            <div class="footer-section">
+                <h3>Ish Vaqti</h3>
+                <p>Dushanba - Juma: 9:00 - 18:00</p>
+                <p>Shanba: 10:00 - 15:00</p>
+                <p>Yakshanba: Dam olish</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 EduPro. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        const coursesCarousel = document.getElementById('coursesCarousel');
+        const scrollAmount = 350; // Adjust based on card width + gap
+
+        function scrollCarousel(direction) {
+            coursesCarousel.scrollBy({
+                left: direction * scrollAmount,
+                behavior: 'smooth'
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // Close mobile menu if open
+                const navLinks = document.getElementById('navLinks');
+                if (navLinks.classList.contains('active')) {
+                    navLinks.classList.remove('active');
+                }
+            });
+        });
+
+        // Add intersection observer for fade-in animations
+        const fadeInElements = document.querySelectorAll('.info-card, .course-card, .teacher-card, .stat-card, .testimonial-card');
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = `fadeInUp 0.8s ease-out forwards`;
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        fadeInElements.forEach(element => {
+            element.style.opacity = '0'; // Hide initially for animation
+            observer.observe(element);
+        });
+
+    </script>
+</body>
+</html>
